@@ -1,3 +1,4 @@
+/* Overall page appearance */
 body {
   margin: 0;
   background: #d6d6d6;
@@ -5,6 +6,7 @@ body {
   font-family: Georgia, "Times New Roman", serif;
 }
 
+/* Title and navigation area */
 .page-header {
   width: min(980px, 100%);
   margin: 0 auto;
@@ -28,11 +30,13 @@ nav a {
   font-size: 1.25rem;
 }
 
+/* Main content width */
 main {
   width: min(980px, 100%);
   margin: 0 auto;
 }
 
+/* Two-column introduction section */
 .intro {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
@@ -51,6 +55,7 @@ main {
   margin: 0;
 }
 
+/* Featured image styling */
 .hero-image img {
   display: block;
   width: 100%;
@@ -60,12 +65,14 @@ main {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
 }
 
+/* Grid gallery for the video and images */
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0;
 }
 
+/* Consistent media sizing across the gallery */
 .gallery-grid img,
 .gallery-grid video {
   display: block;
@@ -75,6 +82,7 @@ main {
   background: #000;
 }
 
+/* Responsive stacking for smaller screens */
 @media (max-width: 760px) {
   .intro {
     grid-template-columns: 1fr;

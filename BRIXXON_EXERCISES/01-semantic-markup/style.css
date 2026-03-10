@@ -1,3 +1,4 @@
+/* Base page styles */
 body {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
@@ -6,11 +7,13 @@ body {
   line-height: 1.35;
 }
 
+/* Shared layout container */
 .container {
   width: min(960px, calc(100% - 32px));
   margin: 0 auto;
 }
 
+/* Header, footer, and highlighted aside blocks */
 .site-header,
 .site-footer,
 aside {
@@ -37,6 +40,7 @@ main {
   padding: 18px 0 0;
 }
 
+/* Recipe headings and introduction */
 h2,
 h3 {
   margin: 0 0 18px;
@@ -52,6 +56,7 @@ h3 {
   font-size: 1.1rem;
 }
 
+/* Ingredient and instruction lists */
 ul,
 ol {
   padding-left: 2rem;
@@ -68,6 +73,7 @@ aside {
   margin-bottom: 10px;
 }
 
+/* Footer text */
 .site-footer p {
   margin: 0;
   font-size: 1rem;
