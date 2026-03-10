@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #ececec;
+  color: #101010;
+  line-height: 1.35;
+}
+
+.container {
+  width: min(960px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.site-header,
+.site-footer,
+aside {
+  background: #d9d9d9;
+}
+
+.site-header,
+.site-footer {
+  margin: 10px auto 0;
+  padding: 22px 0;
+}
+
+.site-header h1 {
+  margin: 0 0 24px;
+  font-size: clamp(2.2rem, 5vw, 3rem);
+}
+
+nav a {
+  margin-right: 0.5rem;
+  color: #0d3ea9;
+}
+
+main {
+  padding: 18px 0 0;
+}
+
+h2,
+h3 {
+  margin: 0 0 18px;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+}
+
+h3 {
+  font-size: clamp(1.8rem, 3vw, 2.35rem);
+}
+
+.lead {
+  margin: 0 0 28px;
+  font-size: 1.1rem;
+}
+
+ul,
+ol {
+  padding-left: 2rem;
+  font-size: 1.15rem;
+}
+
+aside {
+  margin: 22px 0 28px;
+  padding: 28px 18px;
+  font-size: 1.05rem;
+}
+
+.site-footer {
+  margin-bottom: 10px;
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 1rem;
+}
